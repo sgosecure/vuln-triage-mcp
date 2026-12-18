@@ -1,4 +1,6 @@
 ## What it does: You give it a CVE number and it asks the government's vulnerability database (NVD) for the details and the CVSS score.
+# git add . && git commit -m "First tool: lookup_cve" && git push -u origin main
+
 
 from mcp.server.fastmcp import FastMCP
 import httpx
