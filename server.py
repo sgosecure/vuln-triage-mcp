@@ -43,12 +43,7 @@ def audit(tool: str, inp):
                              "tool": tool, "input": inp}))
 
 
-# @mcp.tool()
-# def load_scan(path: str = "scan.json") -> list[dict]:
-#     """Load scanner findings from a local file."""
-#     audit("load_scan", path)
-#     with open(path) as f:
-#         return json.load(f)
+
 
 def is_suspicious(text: str) -> bool:
     t = text.lower()

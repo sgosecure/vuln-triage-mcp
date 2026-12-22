@@ -1,6 +1,6 @@
 # vuln-triage-mcp
 
-## Day 13: Make the repo look professional
+## Day 13: Repo Clean 
 
 **README sections:**
 1. One sentence: *"An MCP server that triages vulnerabilities using CVSS, EPSS and CISA KEV, hardened and red-teamed against prompt injection."*
