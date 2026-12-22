@@ -1,6 +1,6 @@
 ## Day 12: NIST AI RMF write-up (short version)
 
-# Create `AI_RMF_Profile.md` with 4 headings. Write 3–5 bullets under each.
+#  `AI_RMF_Profile.md` with 4 headings. 
 
 # NIST AI RMF Profile: vuln-triage-mcp
  

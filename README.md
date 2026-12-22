@@ -11,7 +11,6 @@
 6. Demo GIF: record it with Kap (free on Mac) showing Claude prioritizing CVEs
 
 
-*"An MCP server that triages vulnerabilities using CVSS, EPSS and CISA KEV, hardened and red-teamed against prompt injection."*
 
 # 1. One sentence 
 
